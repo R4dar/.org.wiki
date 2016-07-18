@@ -1,24 +1,36 @@
-# Objetivos
+# Objetivo
 
-## Geral
 Oferecer uma ferramenta pra entregar clientes de Android, iOS e Web, usando a rede do Telegram.
 
-## Específicos
+## Aplicativo Android e iOS
 
-### Customização
-1. Cores, Ícones e Nome;
-2. Sobre
-3. Vendor
-4. Splash Screen - novos textos e imagens
-5. Possibilidade de incluir forms nas telas do splash (Nome, Idade, Bairro, contatos, Tags, etc)
-6. FAVORITOS: Vir com grupos/canais pré-definidos como Favoritos.
+Para o aplicativo mobile, será utilizado como base o [Plus Messenger](https://github.com/Mutirao/Plus-Messenger), que já conta com modelo estruturado para Temas, interface com abas, ordenação por situação (não lidas), aba específica de de favoritos, entre outras várias funcionalidades customizáveis a nível de usuário.
 
-### Novas Funcioanlidades
-1. Criar menu/aba com conteúdo personalizável (Tipo GetGems)
-2. Criar notificação especial, que trava tudo e mostra apenas uma opção.
-3. Menu ou Aba com links para Canais, Grupos e Robôs do Telegram
-4. Dashboard: Dados, análise, agenda, demandas, avisos, etc.
-5. Um botão de "aceitar" que autoriza entrar em vários grupos, assinar vários canais e/ou startar vários robôs.
-6. Logo depois de confirmar o telefone, mas antes de abrir os chats, abre uma tela pra entrar com o "Login Cidadão" / ID.br
+### Customizações Necessárias
+* Cores, Ícones e Nome;
+* Mudar (retirar/acrescentar) itens do menu principal
+* Novos textos e imagens de apresentação
+* Possibilidade de incluir formulários nas telas de apresentação (Nome, Idade, Bairro, contatos, Tags, etc)
+* Favoritos Pré-definidos
+
+### Novas Funcionalidades
+* Criar menu/aba com conteúdo personalizável: Canais, Grupos e Robôs do Telegram;
+* Criar notificação especial: só libera o app quando executar a tarefa;
+* Criar Dashboard (à lá GetGens): Análise, agenda, demandas, avisos, etc. 
 
 
+## Cliente Web
+
+Para o cliente web, usaremos como base o [Webogram](https://github.com/zhukov/webogram) e o primeiro desafio é implementar nele funcionalidades parecidas com a do Plus Messenger, de abas, favoritos, ordenação e temas.
+
+### Customizações Necessárias
+* Cores, Ícones e Nome;
+* Mudar (retirar/acrescentar) itens do menu principal
+* Nova Página de apresentação
+* Possibilidade de incluir formulários na tela de apresentação (Nome, Idade, Bairro, contatos, Tags, etc)
+* Favoritos Pré-definidos
+
+### Novas Funcionalidades
+* Criar menu/aba com conteúdo personalizável: Canais, Grupos e Robôs do Telegram;
+* Criar notificação especial: só libera o app quando executar a tarefa;
+* Criar Dashboard (à lá GetGens): Análise, agenda, demandas, avisos, etc. 
